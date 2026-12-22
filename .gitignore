@@ -1,0 +1,10 @@
+# Build output and Python leftovers
+out/
+*.class
+__pycache__/
+
+# Local student records can contain personal information
+students.csv
+
+# VS Code workspace settings
+.vscode/
